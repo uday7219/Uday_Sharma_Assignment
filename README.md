@@ -86,7 +86,7 @@ Job_Data_Analysis/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/uday7219/uday.SIP.Ai.Ml.git
+git clone https://github.com/uday7219/Uday_Sharma_Assignment.git
 ```
 
 ### 2️⃣ Install Required Libraries
